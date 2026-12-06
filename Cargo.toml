@@ -1,0 +1,12 @@
+[package]
+name = "order-system"
+version = "1.0.0"
+edition = "2021"
+description = "نظام تسجيل الطلبات - Orders registration system (std only, no external crates)"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
